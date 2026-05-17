@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.TaskMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#3B82F6</item>
+        <item name="android:statusBarColor">#000B1D</item>
+
+        <item name="colorAccent">#3B82F6</item>
+        <item name="colorControlActivated">#3B82F6</item>
+    </style>
+
+    <style name="Theme.TaskMate" parent="Base.Theme.TaskMate" />
+</resources>

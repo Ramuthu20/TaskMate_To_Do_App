@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FigmaNavTheme" parent="">
+        <item name="colorSecondaryContainer">@color/figma_blue</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="colorPrimaryContainer">@color/figma_blue</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+    </style>
+</resources>

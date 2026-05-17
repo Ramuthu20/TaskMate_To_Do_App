@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_blue">#2AAEF5</color>
+    <color name="inactive_gray">#D3D3D3</color>
+    <color name="footer_gray">#5D5F60</color>
+    <color name="btn_blue">#3B82F6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="primary_blue">#2970FF</color>
+    <color name="app_bg">#F4FBFF</color>
+    <color name="task_card_stroke">#2AAEF5</color>
+    <color name="todays_task_divider">#CCCCCC</color>
+    <color name="completed_bg">#B5FCBA</color>
+    <color name="completed_text">#08550E</color>
+    <color name="pending_bg">#FABA92</color>
+    <color name="pending_text">#993C02</color>
+    <color name="text_bold_nav">#515456</color>
+    <color name="hint_gray">#BABEC1</color>
+    <color name="figma_blue">#2970FF</color>
+
+    <!-- New Colors -->
+    <color name="dark_navy">#0D1B35</color>
+    <color name="text_gray">#73787A</color>
+    <color name="text_dark">#515456</color>
+    <color name="task_text">#49454F</color>
+    <color name="sign_out_bg">#FFA5A5</color>
+    <color name="sign_out_text">#840606</color>
+    <color name="avatar_gray">#BDBDBD</color>
+    <color name="icon_gray">#5D5F60</color>
+    <color name="dialog_text">#515456</color>
+</resources>

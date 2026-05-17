@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">TaskMate</string>
+    <string name="welcome_back">Welcome Back !</string>
+    <string name="sign_in_continue">Sign in to continue</string>
+    <string name="username_label">Username</string>
+    <string name="username_placeholder">Enter your username</string>
+    <string name="password_label">Password</string>
+    <string name="password_placeholder">Enter your password</string>
+    <string name="forgot_password">Forgot password ?</string>
+    <string name="sign_in_btn">Sign in</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="sign_up">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_today">Join TaskMate today</string>
+    <string name="email_label">Mail</string>
+    <string name="email_placeholder">Enter your E-Mail</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="confirm_password_placeholder">Enter the password again</string>
+    <string name="already_account">Already have an account? </string>
+    <string name="sign_up_btn">Sign up</string>
+    <string name="my_tasks_title">My Tasks</string>
+    <string name="todays_tasks_label">Today\'s Tasks</string>
+    <string name="completed_label">Completed</string>
+    <string name="pending_label">Pending</string>
+    <string name="edit_tasks_btn">Edit Tasks</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_about">About</string>
+
+    <!-- Add Task Dialog -->
+    <string name="add_new_task">Add New Task</string>
+    <string name="enter_task_hint">Enter your task here</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="task_added">Task added!</string>
+    <string name="task_deleted">Task deleted!</string>
+    <string name="delete_task">Delete task</string>
+    <string name="task_error">Please enter a task</string>
+
+    <!-- Sign Out Dialog -->
+    <string name="sign_out_title">Sign Out</string>
+    <string name="sign_out_message">Do you really want to sign out ?</string>
+    <string name="btn_yes">Yes</string>
+    <string name="btn_no">No</string>
+
+    <!-- User Info -->
+    <string name="user_info_title">My Profile</string>
+    <string name="edit_info_title">Edit Info</string>
+    <string name="edit_info_username_hint">Enter New Username</string>
+    <string name="edit_info_email_hint">Enter New E-Mail</string>
+    <string name="info_updated">Info updated successfully!</string>
+    <string name="btn_edit_info">Edit Info</string>
+    <string name="btn_sign_out">Sign Out</string>
+
+    <!-- Dev Info -->
+    <string name="dev_info_title">About Developer</string>
+    <string name="dev_name">Ramuthu Peshadi</string>
+    <string name="dev_student_id">2023T01887</string>
+    <string name="dev_personal_statement">Passionate about building clean and intuitive mobile experiences</string>
+    <string name="dev_release_version">V1.0.0</string>
+    <string name="dev_student_id_label">Student ID</string>
+    <string name="dev_statement_label">Personal Statement</string>
+    <string name="dev_version_label">Release Version</string>
+    <string name="btn_exit">Exit</string>
+
+    <!-- General -->
+    <string name="profile_icon_desc">Profile</string>
+    <string name="login_success">Login Successful!</string>
+    <string name="signup_success">Account created successfully!</string>
+    <string name="error_username_required">Username is required</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_email_invalid">Enter a valid email</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+</resources>
