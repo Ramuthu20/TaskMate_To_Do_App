@@ -2,6 +2,12 @@
 
 TaskMate is an Android to-do list application designed to help users organize and manage their daily tasks. It allows users to create an account, manage personal tasks, track task completion, and keep their task lists organized.
 
+## UI/UX Design
+
+The application's user interface was designed using Figma.
+
+[View TaskMate UI/UX Design](https://www.figma.com/design/Q6vDnBu92c5EkFmlzgfrUg/To-Do-App?node-id=0-1&p=f)
+
 ## Features
 
 - **User Registration:** Create an account using a username, email, and password.
